@@ -61,7 +61,7 @@ plugins:
 author:
   name   : "First Lastname"
   avatar : /assets/images/headshot.jpg
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : Current M.S. in Geographic Information Science student at Clark University and Research Associate at Extractives@Clark.
   links:
     - label: LinkedIn
       icon: "fas fa-fw fa-link"
