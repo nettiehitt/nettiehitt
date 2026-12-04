@@ -1,7 +1,37 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
+layout: single
 author_profile: true
+classes: wide
+title: "Portfolio"
+permalink: /
 ---
+
+## Hi, I'm Nettie
+
+I'm an M.S. student in Geographic Information Science at Clark University and a Research Associate at Extractives@Clark. This site is a home for selected research, mapping, and geospatial work.
+
+## Selected Work
+
+{% assign projects = site.data.projects %}
+{% if projects and projects.size > 0 %}
+<div class="grid__wrapper">
+  {% for project in projects %}
+  <div class="grid__item">
+    <article class="archive__item">
+      {% if project.image %}
+      <a href="{{ project.url | default: '/about/' }}">
+        <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: project.title | escape }}">
+      </a>
+      {% endif %}
+      <h3 class="archive__item-title">
+        {% if project.url %}<a href="{{ project.url }}">{{ project.title | escape }}</a>{% else %}{{ project.title | escape }}{% endif %}
+      </h3>
+      <p>{{ project.description | escape }}</p>
+      {% if project.tags %}<p><strong>Focus:</strong> {{ project.tags | join: ", " | escape }}</p>{% endif %}
+    </article>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<p>I'm currently selecting projects to feature here. In the meantime, you can <a href="/about/">learn more about me</a> or <a href="mailto:nettie.b.hitt@gmail.com">get in touch</a>.</p>
+{% endif %}

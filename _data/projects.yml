@@ -1,0 +1,11 @@
+# Add one entry per project to build the portfolio cards on the homepage.
+# Example fields:
+# - title: Project title
+#   description: What you did and the result or impact.
+#   url: /projects/project-slug/  # or an external URL
+#   image: /assets/images/project-image.jpg
+#   image_alt: Short description of the image
+#   tags:
+#     - GIS
+#     - Research
+[]
