@@ -59,9 +59,8 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "First Lastname"
   avatar : /assets/images/headshot.jpg
-  bio    : Current M.S. in Geographic Information Science student at Clark University and Research Associate at Extractives@Clark.
+  bio    : M.S. in Geographic Information Science student at Clark University | Research Associate at Extractives@Clark
   links:
     - label: LinkedIn
       icon: "fas fa-fw fa-link"
